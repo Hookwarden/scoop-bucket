@@ -1,12 +1,12 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "Webhook signature-verification audit tool",
   "homepage": "https://hookwarden.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Hookwarden/hookwarden/releases/download/v0.12.0/hookwarden-windows-x64.exe#/hookwarden.exe",
-      "hash": "c481068f1e0ae9b71323b7fe8adf4d0d0648bd47100138f51c9e7e16e329b812"
+      "url": "https://github.com/Hookwarden/hookwarden/releases/download/v0.13.0/hookwarden-windows-x64.exe#/hookwarden.exe",
+      "hash": "6f29b702195e8d4923efbad4c551bdaa608c24d2b09e8c123b64d2a98d3b85de"
     }
   },
   "bin": "hookwarden.exe",
